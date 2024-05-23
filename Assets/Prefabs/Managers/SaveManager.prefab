@@ -30,7 +30,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4064551129961286039
 MonoBehaviour:
@@ -44,7 +44,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7216ca56cb6b4c81a5e1ba6cb5a953d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  userDataName: Assets/Data/General/UserData
-  gameDataName: Assets/Data/General/GameData
-  levelDataFolder: Assets/Data/Levels/Level
   itemDatabase: {fileID: 11400000, guid: 8d094825f63458c4b9537b7fd33c1265, type: 2}
+  _boosterIdsToInitialize: 640000006500000067000000
+  _powerUpIdsToInitialize: 690000006a0000006b0000006c000000
+  _initialBoosterCount: 10
+  currentLevelToStartIfExists: 1
